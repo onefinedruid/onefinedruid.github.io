@@ -19,7 +19,8 @@
     flex-direction: column;
 }
 
-.container h1 p {
+.container h1,
+.container p {
     background-color: rbga(255, 255, 255, 0.5);
 }
 
