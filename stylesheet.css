@@ -19,6 +19,10 @@
     flex-direction: column;
 }
 
+.comtainer h1 p {
+    background: rbga(255, 255, 255, 0.5)
+}
+
 .container p {
     width: auto;
 }
