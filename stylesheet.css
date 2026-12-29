@@ -5,13 +5,16 @@
 }
 
 .container {
-    display: flex;
-    flex-direction: column;
     height: 250vh;
     width: auto;
     padding: 1rem;
     background: linear-gradient(to bottom, white, lightgrey);
     align-items: start;
+}
+
+.audio {
+    display:flex;
+    flex-direction: column;
 }
 
 .container p {
