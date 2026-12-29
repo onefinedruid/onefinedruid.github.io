@@ -11,7 +11,7 @@
     background: linear-gradient(to bottom, white, lightgrey);
     align-items: start;
     background: URL("clouds.jpg");
-    background-size: cover;
+    background-size: contain;
 }
 
 .audio {
