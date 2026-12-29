@@ -5,7 +5,7 @@
 }
 
 .container {
-    height: 250vh;
+    height: 350vh;
     width: auto;
     padding: 1rem;
     background: linear-gradient(to bottom, white, lightgrey);
@@ -39,7 +39,8 @@ h1 {
     }
 
     .audio {
-        flex-direction: row
+        flex-direction: row;
+        flex-wrap: wrap;
     }
     
 }
