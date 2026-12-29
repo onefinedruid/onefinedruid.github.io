@@ -37,7 +37,7 @@ h1 {
     }
 
     .container {
-        height: 150vh;
+        height: 100vh;
         background-size: contain;
         background-repeat: no-repeat;
     }
