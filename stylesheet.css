@@ -5,7 +5,7 @@
 }
 
 .container {
-    height: 150vh;
+    height: 350vh;
     width: auto;
     padding: 1rem;
     background: linear-gradient(to bottom, white, lightgrey);
@@ -37,6 +37,7 @@ h1 {
     }
 
     .container {
+        height: 150vh;
         background-size: contain;
         background-repeat: no-repeat;
     }
