@@ -15,7 +15,7 @@
 }
 
 .container p {
-    width: 33vw;
+    width: auto;
 }
 
 svg {
@@ -36,6 +36,10 @@ h1 {
         text-align: left;
     }
 
+    .container p {
+        width: 33vw;
+    }
+    
 }
 
 
